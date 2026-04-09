@@ -1,0 +1,142 @@
+[
+  {
+    "name": "my-awesome-skills",
+    "description": "AI 全明星軍火庫 — Gemini CLI / Claude 多 Agent 協作技能集",
+    "tags": ["Claude", "Gemini", "AI Agent"],
+    "github": "https://github.com/s813082/my-awesome-skills",
+    "emoji": "🤖"
+  },
+  {
+    "name": "doll-inventory-system",
+    "description": "娃娃庫存管理系統，支援批次上傳與即時查詢",
+    "tags": ["Python", "Flask", "SQLite"],
+    "github": "https://github.com/s813082/doll-inventory-system",
+    "emoji": "🪆"
+  },
+  {
+    "name": "wedding-guest-system",
+    "description": "婚禮賓客管理系統，座位安排與出席追蹤",
+    "tags": ["Web", "JavaScript"],
+    "github": "https://github.com/s813082/wedding-guest-system",
+    "emoji": "💒"
+  },
+  {
+    "name": "story-spark",
+    "description": "AI 故事產生器，激發創意寫作靈感",
+    "tags": ["AI", "Creative Writing"],
+    "github": "https://github.com/s813082/story-spark",
+    "emoji": "✨"
+  },
+  {
+    "name": "zhenhuan-chronicle",
+    "description": "甄嬛傳角色關係與劇情解析互動式體驗",
+    "tags": ["JavaScript", "Data Visualization"],
+    "github": "https://github.com/s813082/zhenhuan-chronicle",
+    "emoji": "👑"
+  },
+  {
+    "name": "youtube-shorts-ai-generator",
+    "description": "AI 驅動的 YouTube Shorts 自動化內容產生器",
+    "tags": ["AI", "Python", "YouTube"],
+    "github": "https://github.com/s813082/youtube-shorts-ai-generator",
+    "emoji": "🎬"
+  },
+  {
+    "name": "telegram-bot",
+    "description": "Telegram 機器人，自動化通知與互動功能",
+    "tags": ["Python", "Telegram API"],
+    "github": "https://github.com/s813082/telegram-bot",
+    "emoji": "🤖"
+  },
+  {
+    "name": "sedentary-reminder",
+    "description": "久坐提醒工具，定時提醒站起來動一動",
+    "tags": ["Health", "Utility"],
+    "github": "https://github.com/s813082/sedentary-reminder",
+    "emoji": "🧘"
+  },
+  {
+    "name": "geo-seo-claude",
+    "description": "結合地理資訊的 SEO 分析工具，由 Claude 驅動",
+    "tags": ["AI", "SEO", "Claude"],
+    "github": "https://github.com/s813082/geo-seo-claude",
+    "emoji": "🌍"
+  },
+  {
+    "name": "decode-pdf",
+    "description": "PDF 解析與內容擷取工具",
+    "tags": ["Python", "PDF"],
+    "github": "https://github.com/s813082/decode-pdf",
+    "emoji": "📄"
+  },
+  {
+    "name": "fb-helper",
+    "description": "Facebook 自動化輔助工具",
+    "tags": ["Automation", "JavaScript"],
+    "github": "https://github.com/s813082/fb-helper",
+    "emoji": "📘"
+  },
+  {
+    "name": "org-chart",
+    "description": "組織架構圖產生器，視覺化呈現團隊結構",
+    "tags": ["Visualization", "JavaScript"],
+    "github": "https://github.com/s813082/org-chart",
+    "emoji": "🏢"
+  },
+  {
+    "name": "stock",
+    "description": "股票資訊追蹤與分析工具",
+    "tags": ["Finance", "Python"],
+    "github": "https://github.com/s813082/stock",
+    "emoji": "📈"
+  },
+  {
+    "name": "TravelInsight",
+    "description": "旅遊數據洞察平台，分析旅遊趨勢與推薦",
+    "tags": ["Data", "Travel", "Python"],
+    "github": "https://github.com/s813082/TravelInsight",
+    "emoji": "✈️"
+  },
+  {
+    "name": "NLExtension",
+    "description": "自然語言處理擴充工具集",
+    "tags": ["NLP", "Extension"],
+    "github": "https://github.com/s813082/NLExtension",
+    "emoji": "🧩"
+  },
+  {
+    "name": "ptt",
+    "description": "PTT 爬蟲與資料分析工具",
+    "tags": ["Python", "Crawler"],
+    "github": "https://github.com/s813082/ptt",
+    "emoji": "📡"
+  },
+  {
+    "name": "youtube",
+    "description": "YouTube 資料擷取與分析工具",
+    "tags": ["Python", "YouTube API"],
+    "github": "https://github.com/s813082/youtube",
+    "emoji": "▶️"
+  },
+  {
+    "name": "n8n",
+    "description": "n8n 自動化工作流配置與自訂節點",
+    "tags": ["n8n", "Automation"],
+    "github": "https://github.com/s813082/n8n",
+    "emoji": "⚡"
+  },
+  {
+    "name": "init-workspace",
+    "description": "開發環境初始化腳本，一鍵配置工作區",
+    "tags": ["DevOps", "Shell"],
+    "github": "https://github.com/s813082/init-workspace",
+    "emoji": "🛠️"
+  },
+  {
+    "name": "init-my-workflow",
+    "description": "個人工作流自動化模板與設定",
+    "tags": ["Workflow", "Automation"],
+    "github": "https://github.com/s813082/init-my-workflow",
+    "emoji": "🔧"
+  }
+]
